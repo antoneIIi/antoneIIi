@@ -1,7 +1,7 @@
 <div align="center">
 
 <img align="right" src="https://file.garden/aeWblX8drAn4J6VK/bf6a691348fa1495cfd17557a7906861.jpg" width="300"> 𝗦𝗣𝗔𝗠 𝗙𝗢𝗟𝗟𝗢𝗪 𝗔𝗖𝗖𝗢𝗨𝗡𝗧 and also back—up for my username: @a𝗻𝘁𝗼𝗻𝗲𝗜𝗜𝗶
-until that little shit decide to fucking apologize for being a fascist. Don't ming the profile photo, I did this at 3 am, I'm shivering and I'm so fucking mind
+until that little shit decide to fucking apologize for being a fascist. Don't mind the profile photo, I did this at 3 am, I'm shivering and I'm so fucking irritated cuz of the kimi drama. **#FUCKOFFKIMI**
 
 <table width="85%" height="340" align="center" border="1" bordercolor="#343943">
 <tr>

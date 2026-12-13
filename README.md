@@ -4,7 +4,7 @@
 until that little shit decide to fucking apologize for being a fascist. Don't mind the profile photo, I did this at 3 am, I'm shivering and I'm so fucking irritated cuz of the kimi drama. **#FUCKOFFKIMI**
 
 $685.900 colombian pesos for the username who wants it💙💙💙💙
-<img src="https://file.garden/aeWblX8drAn4J6VK/Screenshot_20261213_130618.jpg" width="300">
+<img src="https://file.garden/aeWblX8drAn4J6VK/Screenshot_20261213_130618.jpg" width="260">
 
 <table width="85%" height="340" align="center" border="1" bordercolor="#343943">
 <tr>

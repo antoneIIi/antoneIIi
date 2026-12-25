@@ -1,6 +1,6 @@
 <div align="center">
 
-<img align="right" src="https://file.garden/aeWblX8drAn4J6VK/bf6a691348fa1495cfd17557a7906861.jpg" width="300"> My repository name got retired I'm going to #cry
+<img align="right" src="https://file.garden/aeWblX8drAn4J6VK/bf6a691348fa1495cfd17557a7906861.jpg" width="300"> **repository name** got extinct. <ins>@landorable</ins> is my main account. **SPAM FOLLOW**
 
 
 <table width="85%" height="340" align="center" border="1" bordercolor="#343943">

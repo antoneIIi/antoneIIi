@@ -2,9 +2,9 @@
   
 <a href="https://hits.sh/github.com/haidaware/hits/"><img alt="Hits" src="https://hits.sh/github.com/haidaware/hits.svg?style=flat-square&label=%E3%85%A4%F0%93%8F%BC%E2%99%A1%E0%BE%80%E0%BD%B2.%20%DB%AB%E3%85%A4&color=00000000&labelColor=00000000" width="135"></a>
   
-<img src="https://file.garden/aeWblX8drAn4J6VK/1000319943-ezgif.com-optimize.gif" width="400">
+<img src="https://file.garden/aeWblX8drAn4J6VK/1000319947-kick-500-ezgif.com-crop.gif" width="500">
 
-
+#ㅤㅤ MY **AWARDS**ㅤ. ꒰
 
 <table width="85%" height="320" align="center" border="1" bordercolor="#343943">
 <tr>

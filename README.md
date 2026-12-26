@@ -1,6 +1,7 @@
 <div align="center">
 
-<img align="right" src="https://file.garden/aeWblX8drAn4J6VK/bf6a691348fa1495cfd17557a7906861.jpg" width="300"> **repository name** got extinct. <ins>@landorable</ins> is my main account. **SPAM FOLLOW**
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled567_20261225230244.png" width="400">
+<img src="https://file.garden/aeWblX8drAn4J6VK/0af96bb0e9ddf0d08d010c0e5898be5e.gif" width="400">
 
 
 <table width="85%" height="340" align="center" border="1" bordercolor="#343943">

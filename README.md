@@ -4,7 +4,7 @@
   
 <img src="https://file.garden/aeWblX8drAn4J6VK/1000319947-kick-500-ezgif.com-crop.gif" width="500">
 
-#ㅤㅤ MY **AWARDS**ㅤ. ꒰
+#ㅤ MY **AWARDS**ㅤ. ꒰
 
 <table width="85%" height="320" align="center" border="1" bordercolor="#343943">
 <tr>

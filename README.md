@@ -16,7 +16,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&center=true&vCenter=true&width=435&height=23&lines=as%E3%85%A4%405poke)](https://git.io/typing-svg) 
 
-[pt-awards](https://github.com/pt-awards) + [pt-walk-of-fame](https://github.com/pt-walk-of-fame) + [pt-stars](https://github.com/pt-stars) + [pt-nominations](https://github.com/pt-nominations) 
+[pt-awards](https://github.com/pt-awards) + [pt-walk-of-fame](https://github.com/pt-walk-of-fame) + [pt-stars](https://github.com/pt-stars) + [pt-nominations](https://github.com/pt-nominations) + [pt-fashion](https://github.com/pt-fashion) 
 </td>
 </tr>
 </table>
